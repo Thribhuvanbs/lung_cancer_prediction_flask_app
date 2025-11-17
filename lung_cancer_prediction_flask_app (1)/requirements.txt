@@ -1,5 +1,8 @@
-
-flask
-torch
+streamlit
+numpy
+pandas
 scikit-learn
+torch
 joblib
+pickle-mixin
+matplotlib
